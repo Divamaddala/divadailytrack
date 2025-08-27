@@ -1,0 +1,127 @@
+/* Variables */
+:root {
+  --primary-color: #4a6fa5;
+  --secondary-color: #ff9800;
+  --accent-color: #4caf50;
+  --error-color: #f44336;
+  --success-color: #2ecc71;
+  --text-color: #333;
+  --bg-color: #fff;
+  --border-color: #ccc;
+}
+
+/* Dark mode */
+body.dark-mode {
+  --bg-color: #121212;
+  --text-color: #f5f5f5;
+  --border-color: #444;
+}
+
+/* Global styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+header {
+  width: 100%;
+  background: var(--primary-color);
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  margin: 0;
+}
+main {
+  max-width: 1000px;
+  width: 90%;
+  margin: 1.5rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+section {
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  padding: 1rem;
+  border-radius: 8px;
+}
+h2 {
+  margin-bottom: 0.8rem;
+}
+
+/* Form */
+.expense-form form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.expense-form input, 
+.expense-form select, 
+.expense-form button {
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+}
+.expense-form button {
+  background: var(--accent-color);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 8px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+.action-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.edit-btn {
+  color: var(--secondary-color);
+}
+.delete-btn {
+  color: var(--error-color);
+}
+
+/* Charts */
+.chart-container {
+  width: 100%;
+  height: 300px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: var(--primary-color);
+  color: #fff;
+  margin-top: auto;
+}
